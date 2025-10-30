@@ -1,0 +1,137 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <!-- 无   zhanghao 普  -->
+    <view class="item-box">
+        <view class="item-label">账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhanghao==true}}"  placeholder="账号" model:value="{{zhanghao}}" />
+    </view>
+
+
+    <!-- 无   shangpinbiaoti 普  -->
+    <view class="item-box">
+        <view class="item-label">商品标题</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shangpinbiaoti==true}}"  placeholder="商品标题" model:value="{{shangpinbiaoti}}" />
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >商品成色</view>
+    <picker   class="down-item-picker"     bindchange="shangpinchengseChange" value="{{shangpinchengseIndex}}"  range="{{shangpinchengseList}}">
+                <view class="down-item-picker-text">
+                    {{shangpinchengseIndex||shangpinchengseIndex==0?shangpinchengseList[shangpinchengseIndex]:"请选择商品成色"}}
+                </view>
+    </picker>
+</view>
+
+    <!-- 无   pinpai 普  -->
+    <view class="item-box">
+        <view class="item-label">品牌</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.pinpai==true}}"  placeholder="品牌" model:value="{{pinpai}}" />
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >商品类型</view>
+    <picker   class="down-item-picker"     bindchange="shangpinleixingChange" value="{{shangpinleixingIndex}}"  range="{{shangpinleixingList}}">
+                <view class="down-item-picker-text">
+                    {{shangpinleixingIndex||shangpinleixingIndex==0?shangpinleixingList[shangpinleixingIndex]:"请选择商品类型"}}
+                </view>
+    </picker>
+</view>
+<view class="item-box"    bindtap="uploadshangpintupian">
+    <view   class="item-label">商品图片</view>
+    <image  src="{{shangpintupianPath?shangpintupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+    <com-edit></com-edit>
+
+    <!-- 无   storeupnum 普  -->
+    <view class="item-box">
+        <view class="item-label">收藏数量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+    </view>
+
+
+    <!-- 无   price 普  -->
+    <view class="item-box">
+        <view class="item-label">价格</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.price==true}}"  placeholder="价格" model:value="{{price}}" />
+    </view>
+
+
+    <!-- 无   onelimittimes 普  -->
+    <view class="item-box">
+        <view class="item-label">单限</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.onelimittimes==true}}"  placeholder="单限" model:value="{{onelimittimes}}" />
+    </view>
+
+
+    <!-- 无   alllimittimes 普  -->
+    <view class="item-box">
+        <view class="item-label">库存</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.alllimittimes==true}}"  placeholder="库存" model:value="{{alllimittimes}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>
